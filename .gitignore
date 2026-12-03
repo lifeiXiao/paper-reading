@@ -1,0 +1,7 @@
+# 仅本机保留的聊天定位、去重进度和临时下载
+.archive/
+.tmp/
+*.part
+__pycache__/
+.DS_Store
+Thumbs.db
