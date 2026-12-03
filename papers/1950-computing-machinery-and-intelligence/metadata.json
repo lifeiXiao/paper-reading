@@ -1,0 +1,25 @@
+{
+  "id": "doi:10.1093/mind/LIX.236.433",
+  "title": "Computing Machinery and Intelligence",
+  "authors": ["A. M. Turing"],
+  "year": 1950,
+  "venue": "Mind 59(236), 433–460",
+  "doi": "10.1093/mind/LIX.236.433",
+  "arxiv": null,
+  "topics": ["人工智能", "心灵哲学", "科学方法", "操作化", "行为证据"],
+  "source_url": "https://doi.org/10.1093/mind/LIX.236.433",
+  "originals": [
+    {
+      "version": "1950 年 Mind 发表版；UMBC 课程站提供的期刊扫描件，含 JSTOR 说明页共 29 页",
+      "url": "https://courses.cs.umbc.edu/471/papers/turing_computing_machinery_and_intelligence.pdf",
+      "status": "link_only_rights",
+      "file": null,
+      "bytes": null,
+      "sha256": null
+    }
+  ],
+  "original_status": "link_only_rights",
+  "reading_count": 1,
+  "first_read": "2026-12-03",
+  "last_read": "2026-12-03"
+}
