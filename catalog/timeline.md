@@ -2,6 +2,6 @@
 
 | 日期（北京时间） | 论文与研读记录 | 这次理解的变化 |
 | --- | --- | --- |
-| 2026-12-15 | [沃森「2、4、6」实验 · 第 001 次](../papers/1960-wason-hypothesis-elimination/readings/001-2026-12-15/notes.md) | 已用两组三元组检验隐藏规则，候选规则仍在讨论。 |
+| 2026-12-15 | [沃森「2、4、6」实验 · 第 001 次](../papers/1960-wason-hypothesis-elimination/readings/001-2026-12-15/notes.md) | 用（1，4，5）说明为何参与者自己选的测试能区分两条候选规则。 |
 
 | 2026-12-03 | [图灵《计算机器与智能》· 第 001 次](../papers/1950-computing-machinery-and-intelligence/readings/001-2026-12-03/notes.md) | 首次选篇与导读：从问题的表述进入模仿游戏；尚无用户内容反馈，不推定理解已改变。 |
