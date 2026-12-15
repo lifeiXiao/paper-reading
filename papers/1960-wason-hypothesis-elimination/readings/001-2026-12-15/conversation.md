@@ -99,3 +99,13 @@
 沃森在讨论里提到，参与者可能把任务当成学校里的数列题，先入为主地寻找复杂规律。第一次被告知猜错后，有 10 人在下一次正式作答时给出了正确规则。这也让我们看到，第一次猜错和收到反馈后仍沿用同一种试法，是两种不同的表现。 [原文讨论，第 138–139 页](https://bear.warrington.ufl.edu/brenner/mar7588/Papers/wason-qjep1960.pdf?trk=public_post_comment-text#page=11)
 
 本轮读完范围的收尾消息待补收。
+
+## 17 · 助手
+
+**是，沃森这篇的第一遍读完了。** 我们读了研究问题、实验方法、主要结果和作者讨论。前面几次停在导入，没有交代清楚读到了哪里，这次可以明确收尾。
+
+讨论部分补上了一个重要区别：有人第一次猜错，得到反馈后就修正了。沃森也考虑过，参与者可能被熟悉的数列题带偏，以为答案非得是一条复杂的规律。实验能告诉我们他们**怎么选例子、怎么改猜想**，至于他们为什么偏好某种试法，作者保留了几种解释。 [原文讨论，第 138–139 页](https://bear.warrington.ufl.edu/brenner/mar7588/Papers/wason-qjep1960.pdf?trk=public_post_comment-text#page=11)
+
+这篇留下一句话就够了：**当两种解释都说得通时，找一个会让它们给出不同预测的例子。** 你给的（1，4，5）就是这样的例子。 [首读笔记](https://github.com/lifeiXiao/paper-reading/blob/main/papers/1960-wason-hypothesis-elimination/readings/001-2026-12-15/notes.md)
+
+之后，用户要求把导读和原文细读分开记录。见[第 002 次研读](../002-2026-12-15/conversation.md)。
