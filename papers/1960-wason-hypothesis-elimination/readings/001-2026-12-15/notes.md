@@ -49,3 +49,9 @@
 - **原始记录。** 第 5 号参与者试了（1，3，5）、（16，18，20）、（99，101，103）。这些实例符合「每次加 2」与「三个数严格递增」两条规则，她据此报告前者。用户提出的（1，4，5）能区分这两个猜想。这是课堂式对照，用户并未表述自己相信哪条规则。[第 137 页](https://bear.warrington.ufl.edu/brenner/mar7588/Papers/wason-qjep1960.pdf?trk=public_post_comment-text#page=10)
 - **结果。** 6 人首次报告即正确，22 人首次报告错误，1 人始终未报告规则。首次答对者在报告前平均试 8 组，首次答错者平均试 3.68 组。沃森把每组数字和参与者写下的理由对照，发现首次答对者更常试与自己写下的理由不相容的例子。[第 132–133 页](https://bear.warrington.ufl.edu/brenner/mar7588/Papers/wason-qjep1960.pdf?trk=public_post_comment-text#page=5)
 - **证据边界。** 参与者自行决定怎样试及何时正式作答，比较的是两组的行为关联。样本是 29 名本科生，任务从单个特定例子出发，结果的推广范围有限。[第 138–139 页](https://bear.warrington.ufl.edu/brenner/mar7588/Papers/wason-qjep1960.pdf?trk=public_post_comment-text#page=11)
+
+## 首读收尾：作者怎样解释结果
+
+用户询问是否已经读完。本轮读至讨论部分。在 13 名只报告过一次错误规则的人中，10 人下一次正式作答即正确，3 人没有再报告规则。沃森考虑到，做数列题的经验可能让人误以为只有一种复杂规律值得找。论文同时讨论了九名反复猜错的人。他们可能不知道怎样主动找反例，也可能偏好直接提交猜想，再由实验者判定。这样的数字任务能记录人选择了哪些测试，参与者为何选择它们仍有不同解释。[第 138–139 页](https://bear.warrington.ufl.edu/brenner/mar7588/Papers/wason-qjep1960.pdf?trk=public_post_comment-text#page=11)
+
+首次研读已完成对研究问题、方法、主要结果和作者讨论的阅读。用户没有表述对论文结论的认同或反对。
