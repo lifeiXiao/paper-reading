@@ -1,0 +1,19 @@
+{
+  "id": "arxiv:2611.21596",
+  "title": "SADL: On the Demand-Supply Geometry of Representation Collapse",
+  "authors": ["Junhan Sun", "Yigui Feng", "Mingzhe Liu", "Haoyan Xu", "Lei Ye", "Ziqi Han", "Hanru Bai", "Yanzhao Zhang", "Hao Zhao", "Guofeng Zhang"],
+  "year": 2026,
+  "venue": "arXiv preprint (cs.RO; cs.LG)",
+  "doi": "10.48550/arXiv.2611.21596",
+  "arxiv": "2611.21596",
+  "discussed_version": "2611.21596v2",
+  "version_date": "2026-12-17",
+  "topics": ["人工智能", "JEPA", "世界模型", "表征坍缩", "自监督学习", "机器人"],
+  "source_url": "https://arxiv.org/abs/2611.21596v2",
+  "originals": [{"version": "v2", "file": "original/local/paper-v2.pdf", "bytes": 4722424, "sha256": "c826dca93b8e17ffa5c4a12ad80ebf8b3c62afe256724e0481bd83a522dc721a", "status": "link_only_rights", "local_saved": true, "published": false}],
+  "original_status": "link_only_rights",
+  "reading_count": 1,
+  "first_read": "2026-12-25",
+  "last_read": "2026-12-25",
+  "reading_status": "event_orientation_and_pdf_opening_located; abstract_close_reading_not_started"
+}

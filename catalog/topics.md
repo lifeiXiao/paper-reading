@@ -4,7 +4,7 @@
 
 | 方向 | 可以关注的问题 | 已读论文 |
 | --- | --- | --- |
-| 人工智能与计算机 | 模型如何学习，系统为何可靠或失效 | [计算机器与智能（首次导读中）](../papers/1950-computing-machinery-and-intelligence/README.md) |
+| 人工智能与计算机 | 模型如何学习，系统为何可靠或失效 | [计算机器与智能（首次导读中）](../papers/1950-computing-machinery-and-intelligence/README.md)、[SADL：JEPA 表征坍缩（事件导读）](../papers/2026-sadl-representation-collapse/README.md) |
 | 数学、统计与科学方法 | 怎样从证据得出结论，如何识别不确定性；网络如何建模 | [计算机器与智能：问题表述与行为证据](../papers/1950-computing-machinery-and-intelligence/readings/001-2026-12-03/notes.md)、[沃森「2、4、6」实验：排除假设](../papers/1960-wason-hypothesis-elimination/readings/001-2026-12-15/notes.md) |
 | 网络科学与复杂系统 | 连接结构怎样影响整体行为 | [小世界网络：英文原文续读](../papers/1998-small-world-networks/readings/002-2026-12-25/notes.md) |
 | 认知、心理与神经科学 | 人怎样记忆、判断、学习与做决定 | [沃森「2、4、6」实验](../papers/1960-wason-hypothesis-elimination/README.md)、[沃森原文细读](../papers/1960-wason-hypothesis-elimination/readings/002-2026-12-15/notes.md) |
@@ -13,7 +13,7 @@
 | 生命科学与医学 | 生命机制、疾病研究及证据质量 | 待积累 |
 | 物理、天文与宇宙 | 自然规律、观测与尺度 | 待积累 |
 | 地球、环境与能源 | 气候、生态、能源及可持续性 | 待积累 |
-| 工程、材料与机器人 | 科学发现怎样成为可用的技术 | 待积累 |
+| 工程、材料与机器人 | 科学发现怎样成为可用的技术 | [SADL 与关联的 INTACT：世界模型与行动](../papers/2026-sadl-representation-collapse/readings/001-2026-12-25/notes.md) |
 | 历史、人文与交叉研究 | 不同知识体系如何理解人与世界 | [计算机器与智能：心灵哲学](../papers/1950-computing-machinery-and-intelligence/README.md) |
 
 选择论文时优先考虑：问题有意思、原文可获得、方法和局限能讨论、与其他领域有联系。可交替读经典论文、综述和近期研究，不把“新”或“高引用”当成唯一标准。
