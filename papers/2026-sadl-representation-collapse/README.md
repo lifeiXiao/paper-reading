@@ -35,4 +35,5 @@ PDF 第 1 页即论文首页，无独立封面；印刷页码为 1。摘要在�
 
 - [INTACT v2](https://arxiv.org/abs/2607.26056v2)：Isomorphic Intent-to-Action Learning for Search-Free World Models，2026-12-03 修订；从目标到动作，减少部署时搜索。
 - [I-JEPA](https://arxiv.org/abs/2301.08243)：Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture，2023；理解 JEPA 机制的基础背景。
+- [INTACT-Zero 项目页](https://roboparty.github.io/INTACT-Zero/)：同日续问核对的新演示。约 18M 参数、纯仿真训练后直接部署真机等是项目方主张；截至本轮未独立复现，也未确认对应的新论文。与既有 SADL、INTACT 论文分开记录。
 - [SADL 官方代码](https://github.com/zju3dv/SADL)、[INTACT 官方代码](https://github.com/zju3dv/INTACT-JEPA)：2026-12-25 已核实仓库及实现文件可见；本次未运行复现。

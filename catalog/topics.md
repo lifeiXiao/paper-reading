@@ -4,7 +4,7 @@
 
 | 方向 | 可以关注的问题 | 已读论文 |
 | --- | --- | --- |
-| 人工智能与计算机 | 模型如何学习，系统为何可靠或失效 | [计算机器与智能（首次导读中）](../papers/1950-computing-machinery-and-intelligence/README.md)、[SADL：JEPA 表征坍缩（事件导读）](../papers/2026-sadl-representation-collapse/README.md) |
+| 人工智能与计算机 | 模型如何学习，系统为何可靠或失效 | [计算机器与智能（首次导读中）](../papers/1950-computing-machinery-and-intelligence/README.md)、[SADL：JEPA 表征坍缩与热点证据导读](../papers/2026-sadl-representation-collapse/README.md) |
 | 数学、统计与科学方法 | 怎样从证据得出结论，如何识别不确定性；网络如何建模 | [计算机器与智能：问题表述与行为证据](../papers/1950-computing-machinery-and-intelligence/readings/001-2026-12-03/notes.md)、[沃森「2、4、6」实验：排除假设](../papers/1960-wason-hypothesis-elimination/readings/001-2026-12-15/notes.md) |
 | 网络科学与复杂系统 | 连接结构怎样影响整体行为 | [小世界网络：英文原文续读](../papers/1998-small-world-networks/readings/002-2026-12-25/notes.md) |
 | 认知、心理与神经科学 | 人怎样记忆、判断、学习与做决定 | [沃森「2、4、6」实验](../papers/1960-wason-hypothesis-elimination/README.md)、[沃森原文细读](../papers/1960-wason-hypothesis-elimination/readings/002-2026-12-15/notes.md) |
