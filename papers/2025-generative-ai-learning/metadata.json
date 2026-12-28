@@ -1,0 +1,42 @@
+{
+  "id": "doi:10.1073/pnas.2422633122",
+  "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+  "authors": [
+    "Hamsa Bastani",
+    "Osbert Bastani",
+    "Alp Sungu",
+    "Haosen Ge",
+    "Özge Kabakcı",
+    "Rei Mariman"
+  ],
+  "year": 2025,
+  "venue": "PNAS 122 (26), e2422633122",
+  "doi": "10.1073/pnas.2422633122",
+  "arxiv": null,
+  "discussed_version": "Hamsa Bastani 主页的 68 页作者稿",
+  "topics": [
+    "生成式 AI",
+    "教育",
+    "技能习得",
+    "高中数学",
+    "现场实验"
+  ],
+  "source_url": "https://doi.org/10.1073/pnas.2422633122",
+  "originals": [
+    {
+      "version": "Hamsa Bastani 主页的 68 页作者稿",
+      "url": "https://hamsabastani.github.io/education_llm.pdf",
+      "file": "original/local/paper-author.pdf",
+      "bytes": 1150746,
+      "sha256": "3c480fab94d0b6e466741a181724eba2bb868015f1a16ab998894a3a61067b4a",
+      "status": "link_only_rights",
+      "local_saved": true,
+      "published": false
+    }
+  ],
+  "original_status": "link_only_rights",
+  "reading_count": 1,
+  "first_read": "2026-12-28",
+  "last_read": "2026-12-28",
+  "reading_status": "摘要第一段已读，下一处为 Significance Statement"
+}
