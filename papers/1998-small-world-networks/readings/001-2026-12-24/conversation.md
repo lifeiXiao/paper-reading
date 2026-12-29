@@ -59,3 +59,34 @@
 ## 09 · 用户 · 仅日期 · 续读
 
 继续读？
+
+## 10 · 助手 · 仅日期 · 续读最终回答补收
+
+继续。位置仍是 **PDF 第 1 页，期刊第 440 页右栏，摘要第一句**。我们把这一句读完。
+
+上次读了主语，接下来的谓语是：
+
+> have been used to model
+
+这里 **model 是动词**：用一种简化的表示，研究对象怎样运作。**have been used** 则交代已有的研究背景——作者先告诉我们，这种方法已经用在许多地方。
+
+接着是一串例子。可以先用简单英文理解，不必马上钻进每个领域：
+
+| 原文中的术语 | A simple way to understand it |
+| --- | --- |
+| biological oscillators | Biological systems with repeating cycles. |
+| Josephson junction arrays | Connected superconducting junctions. |
+| excitable media | Systems in which a stimulus can trigger a spreading response. |
+| neural networks | Neurons, or models of neurons, connected together. |
+| spatial games | Players whose interactions depend on their positions. |
+| genetic control networks | Genes linked through regulatory interactions. |
+
+这些对象看起来差别很大，但都可以追问同样的事情：**有哪些单元？谁影响谁？影响怎样随时间展开？**
+
+例如，细胞中的节律可以彼此协调；神经元的活动可以影响相连的神经元。具体机制不同，却都能借助网络来描述。
+
+句末把范围扩展到其他 **self-organizing systems**。这里的 *self-organizing* 可以理解为：局部单元之间的相互作用，能够形成整体的秩序或模式。
+
+回头看，第一句的作用是铺开背景：作者要讨论的网络模型，连接着多个研究领域。我们先读到这个句号。下一句从 **Ordinarily** 开始，作者会把注意力转向这些模型通常怎样安排连接。
+
+〔原回答末尾本机 PDF 文件引用标记省略；原文状态见 ../../original/source.md。〕
