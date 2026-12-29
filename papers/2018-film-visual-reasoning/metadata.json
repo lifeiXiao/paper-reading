@@ -1,0 +1,39 @@
+{
+  "id": "doi:10.1609/aaai.v32i1.11671",
+  "title": "FiLM: Visual Reasoning with a General Conditioning Layer",
+  "authors": [
+    "Ethan Perez",
+    "Florian Strub",
+    "Harm de Vries",
+    "Vincent Dumoulin",
+    "Aaron Courville"
+  ],
+  "year": 2018,
+  "venue": "AAAI 2018, 32(1), 3942–3951",
+  "doi": "10.1609/aaai.v32i1.11671",
+  "arxiv": "1709.07871",
+  "discussed_version": "AAAI-18 会议论文集第 3942–3951 页",
+  "topics": [
+    "视觉推理",
+    "视觉问答",
+    "条件调制"
+  ],
+  "source_url": "https://aaai.org/papers/11671-film-visual-reasoning-with-a-general-conditioning-layer/",
+  "originals": [
+    {
+      "version": "AAAI-18 会议论文集第 3942–3951 页",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/11671/11530",
+      "file": "original/local/paper-aaai.pdf",
+      "bytes": 1476782,
+      "sha256": "eaa3074c640302679289a98d96a3f0fc20f1385c919c6d5429405e1c6f672fe4",
+      "status": "link_only_rights",
+      "local_saved": true,
+      "published": false
+    }
+  ],
+  "original_status": "link_only_rights",
+  "reading_count": 1,
+  "first_read": "2026-12-29",
+  "last_read": "2026-12-29",
+  "reading_status": "摘要第一段（全段）已读，续读引言第一段"
+}
