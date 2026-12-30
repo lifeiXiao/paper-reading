@@ -2,7 +2,8 @@
 
 | 日期（北京时间） | 论文与研读记录 | 这次理解的变化 |
 | --- | --- | --- |
-| 2026-12-29 | [FiLM · 第 001 次](../papers/2018-film-visual-reasoning/readings/001-2026-12-29/notes.md) | 第六篇，读会议版摘要第一段，结合图 1(a) 讨论逐特征调制和错误率减半的含义。 |
+| 2026-12-30 | [FiLM · 第 002 次](../papers/2018-film-visual-reasoning/readings/002-2026-12-30/notes.md) | 按用户要求改为按大章节读，从摘要读至第 1 节结束，结合图 1(b) 讨论多步推理。 |
+| 2026-12-29 | [FiLM · 第 001 次](../papers/2018-film-visual-reasoning/readings/001-2026-12-29/notes.md) | 第六篇，导读会议版摘要，结合图 1(a) 讨论逐特征调制和错误率减半的含义。 |
 | 2026-12-29 | [生成式 AI 与高中数学学习 · 第 002 次](../papers/2025-generative-ai-learning/readings/002-2026-12-29/notes.md) | 续读研究意义说明，按用户要求转为全篇概览，讨论分组、成绩、学生自评和依赖助教的行为证据。 |
 | 2026-12-28 | [生成式 AI 与高中数学学习 · 第 001 次](../papers/2025-generative-ai-learning/readings/001-2026-12-28/notes.md) | 用户希望多读近年论文。读作者稿第 1–2 页摘要第一段，区分练习和独立考试的组间比较。 |
 | 2026-12-25 | [SADL · 第 001 次](../papers/2026-sadl-representation-collapse/readings/001-2026-12-25/notes.md) | 第四篇围绕 JEPA 热点选题；机制导读后，用户续问为何此次动静大，核对 INTACT-Zero 新演示及其证据缺口，区分路线、既有论文与新宣称；首页定位完成，未开始摘要细读，用户尚未反馈理解。 |
