@@ -1,0 +1,37 @@
+{
+  "id": "title:2026:gnfm-generalizable-nerf-with-view-aware-feature-modulation-for-reflective-surgical-instrument-rendering-toward-robot-assisted-surgery",
+  "title": "GNFM: Generalizable NeRF with View-Aware Feature Modulation for Reflective Surgical Instrument Rendering toward Robot-assisted Surgery",
+  "authors": [
+    "Lifei Xiao",
+    "Zhenjie Zhao"
+  ],
+  "year": 2026,
+  "venue": "Computational Visual Media Conference 2026 (CVM 2026), P7",
+  "doi": null,
+  "arxiv": null,
+  "discussed_version": "CVM 2026 官网会议版，PDF 共 14 页",
+  "topics": [
+    "三维视觉",
+    "新视角合成",
+    "条件调制",
+    "神经渲染"
+  ],
+  "source_url": "https://iccvm.org/2026/program.htm",
+  "originals": [
+    {
+      "version": "CVM 2026 官网会议版，PDF 共 14 页",
+      "url": "https://iccvm.org/2026/files/papers/132.pdf",
+      "file": "original/local/paper-cvm2026-132.pdf",
+      "bytes": 1296783,
+      "sha256": "4507fbf49595ef047d20f626e2d5b75763fb17165c93d5a9888a0121791ff885",
+      "status": "link_only_rights",
+      "local_saved": true,
+      "published": false
+    }
+  ],
+  "original_status": "link_only_rights",
+  "reading_count": 1,
+  "first_read": "2026-12-31",
+  "last_read": "2026-12-31",
+  "reading_status": "从 FiLM 延伸的专题导读，讨论方法、证据和 Spotlight 推荐理由。用户阅读进度待确认。"
+}
