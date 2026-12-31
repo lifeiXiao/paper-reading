@@ -9,4 +9,4 @@
 | [SADL: On the Demand-Supply Geometry of Representation Collapse](../papers/2026-sadl-representation-collapse/README.md) | 2026 | JEPA、世界模型、表征坍缩、自监督学习 | link_only_rights（已有本机 v2 副本） | 1（机制及热点证据导读，未开始摘要细读） | 2026-12-25 |
 | [Generative AI without guardrails can harm learning: Evidence from high school mathematics](../papers/2025-generative-ai-learning/README.md) | 2025 | 生成式 AI、教育、技能习得 | link_only_rights（已有本机作者稿） | 2（全篇概览） | 2026-12-29 |
 | [FiLM: Visual Reasoning with a General Conditioning Layer](../papers/2018-film-visual-reasoning/README.md) | 2018 | 视觉推理、视觉问答、条件调制 | link_only_rights（已有本机会议版） | 3（续问视觉问答进展） | 2026-12-31 |
-| [GNFM: Generalizable NeRF with View-Aware Feature Modulation for Reflective Surgical Instrument Rendering toward Robot-assisted Surgery](../papers/2026-gnfm/README.md) | 2026 | 三维视觉、新视角合成、条件调制 | link_only_rights（已有本机会议版） | 1（专题导读） | 2026-12-31 |
+| [GNFM: Generalizable NeRF with View-Aware Feature Modulation for Reflective Surgical Instrument Rendering toward Robot-assisted Surgery](../papers/2026-gnfm/README.md) | 2026 | 三维视觉、新视角合成、条件调制 | link_only_rights（已有本机会议版） | 1（专题导读与证据复核） | 2026-12-31 |
